@@ -114,13 +114,22 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
+
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
 
   return (
     <QueryClientProvider client={queryClient}>
       <AuthProvider>
-        <Outlet />
+        <div className="flex min-h-screen flex-col">
+          <Navbar />
+          <main className="flex-1">
+            <Outlet />
+          </main>
+          <Footer />
+        </div>
         <Toaster position="top-right" richColors />
       </AuthProvider>
     </QueryClientProvider>
