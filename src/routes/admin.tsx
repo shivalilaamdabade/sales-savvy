@@ -32,8 +32,8 @@ import {
   updateCategory,
   deleteCategory,
 } from "@/lib/categories.functions";
-import { listAllOrders, updateOrderStatusAdmin } from "@/lib/admin.functions";
-import { getAdminStats, listUsers } from "@/lib/admin.functions";
+import { listAllOrders } from "@/lib/orders.functions";
+import { getAdminStats, listUsers, updateOrderStatusAdmin } from "@/lib/admin.functions";
 
 export const Route = createFileRoute("/admin")({
   head: () => ({
