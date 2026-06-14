@@ -515,7 +515,7 @@ function OrdersTab() {
                 <tr key={o.id} className="border-b border-border/50">
                   <td className="py-3 px-4 font-mono text-xs">#{o.id.slice(0, 8)}</td>
                   <td className="py-3 px-4">{o.profiles?.name || o.profiles?.email || "—"}</td>
-                  <td className="py-3 px-4 text-right">${Number(o.total_amount).toFixed(2)}</td>
+                  <td className="py-3 px-4 text-right">₹{Number(o.total_amount).toFixed(2)}</td>
                   <td className="py-3 px-4">
                     <select
                       value={o.status}
