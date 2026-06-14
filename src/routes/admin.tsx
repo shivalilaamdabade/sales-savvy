@@ -136,7 +136,7 @@ function DashboardTab() {
     { label: "Total Users", value: stats?.totalUsers ?? 0, icon: Users, color: "bg-blue-50 text-blue-600" },
     { label: "Total Products", value: stats?.totalProducts ?? 0, icon: Package, color: "bg-green-50 text-green-600" },
     { label: "Total Orders", value: stats?.totalOrders ?? 0, icon: ShoppingCart, color: "bg-purple-50 text-purple-600" },
-    { label: "Revenue", value: `$${(stats?.totalRevenue ?? 0).toFixed(2)}`, icon: DollarSign, color: "bg-amber-50 text-amber-600" },
+    { label: "Revenue", value: `₹${(stats?.totalRevenue ?? 0).toFixed(2)}`, icon: DollarSign, color: "bg-amber-50 text-amber-600" },
   ];
 
   return (
@@ -254,7 +254,7 @@ function ProductsTab() {
                   <>
                     <td className="py-3 px-4">{p.name}</td>
                     <td className="py-3 px-4 text-muted-foreground">{p.categories?.category_name || "—"}</td>
-                    <td className="py-3 px-4 text-right">${Number(p.price).toFixed(2)}</td>
+                    <td className="py-3 px-4 text-right">₹{Number(p.price).toFixed(2)}</td>
                     <td className="py-3 px-4 text-right">{p.stock}</td>
                     <td className="py-3 px-4 text-right">
                       <button onClick={() => setEditing(p)} className="p-1.5 text-muted-foreground hover:text-primary transition-colors">

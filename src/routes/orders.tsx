@@ -77,7 +77,7 @@ function OrdersPage() {
                   }`}>
                     {order.status}
                   </span>
-                  <span className="font-bold text-primary">${Number(order.total_amount).toFixed(2)}</span>
+                  <span className="font-bold text-primary">₹{Number(order.total_amount).toFixed(2)}</span>
                 </div>
               </div>
               <div className="flex flex-wrap gap-2">
