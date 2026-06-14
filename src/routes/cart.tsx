@@ -127,7 +127,7 @@ function CartPage() {
               <div className="flex-1">
                 <h3 className="font-semibold text-sm">{item.products?.name}</h3>
                 <p className="text-sm text-primary font-bold mt-1">
-                  ${Number(item.products?.price ?? 0).toFixed(2)}
+                  ₹{Number(item.products?.price ?? 0).toFixed(2)}
                 </p>
                 <div className="flex items-center gap-3 mt-3">
                   <div className="flex items-center border border-border rounded-lg">
@@ -155,7 +155,7 @@ function CartPage() {
               </div>
               <div className="text-right">
                 <p className="font-bold text-sm">
-                  ${(Number(item.products?.price ?? 0) * item.quantity).toFixed(2)}
+                  ₹{(Number(item.products?.price ?? 0) * item.quantity).toFixed(2)}
                 </p>
               </div>
             </div>
@@ -167,7 +167,7 @@ function CartPage() {
             <h3 className="font-bold text-lg">Order Summary</h3>
             <div className="flex justify-between text-sm">
               <span className="text-muted-foreground">Subtotal</span>
-              <span className="font-semibold">${total.toFixed(2)}</span>
+              <span className="font-semibold">₹{total.toFixed(2)}</span>
             </div>
             <div className="flex justify-between text-sm">
               <span className="text-muted-foreground">Shipping</span>
@@ -175,7 +175,7 @@ function CartPage() {
             </div>
             <div className="border-t border-border pt-4 flex justify-between">
               <span className="font-bold">Total</span>
-              <span className="font-bold text-primary text-lg">${total.toFixed(2)}</span>
+              <span className="font-bold text-primary text-lg">₹{total.toFixed(2)}</span>
             </div>
             <Link
               to="/checkout"

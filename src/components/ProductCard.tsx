@@ -57,7 +57,7 @@ export function ProductCard({ id, name, price, imageUrl, rating, reviewCount }: 
             </div>
           )}
         </div>
-        <span className="text-sm font-bold text-primary">${price.toFixed(2)}</span>
+        <span className="text-sm font-bold text-primary">₹{price.toFixed(2)}</span>
       </div>
     </Link>
   );

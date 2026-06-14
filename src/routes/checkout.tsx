@@ -182,7 +182,7 @@ function CheckoutPage() {
                   disabled={orderMutation.isPending}
                   className="h-12 rounded-xl bg-primary text-primary-foreground px-8 font-semibold text-sm hover:bg-primary/90 disabled:opacity-50"
                 >
-                  {orderMutation.isPending ? "Processing..." : `Pay $${total.toFixed(2)}`}
+                  {orderMutation.isPending ? "Processing..." : `Pay ₹${total.toFixed(2)}`}
                 </button>
               </div>
             </div>
@@ -198,13 +198,13 @@ function CheckoutPage() {
                   {item.products?.name} x {item.quantity}
                 </span>
                 <span className="font-medium">
-                  ${(Number(item.products?.price ?? 0) * item.quantity).toFixed(2)}
+                  ₹{(Number(item.products?.price ?? 0) * item.quantity).toFixed(2)}
                 </span>
               </div>
             ))}
             <div className="border-t border-border pt-4 flex justify-between">
               <span className="font-bold">Total</span>
-              <span className="font-bold text-primary text-lg">${total.toFixed(2)}</span>
+              <span className="font-bold text-primary text-lg">₹{total.toFixed(2)}</span>
             </div>
           </div>
         </div>

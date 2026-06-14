@@ -146,7 +146,7 @@ function ProductDetailPage() {
             </span>
           </div>
 
-          <p className="text-3xl font-bold text-primary">${Number(product.price).toFixed(2)}</p>
+          <p className="text-3xl font-bold text-primary">₹{Number(product.price).toFixed(2)}</p>
 
           <p className="text-muted-foreground leading-relaxed">{product.description || "No description available."}</p>
 
