@@ -82,10 +82,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "Sales Savvy — Premium E-Commerce" },
       { name: "description", content: "Sales Savvy is a premium e-commerce platform offering curated products with seamless checkout, reviews, and an admin dashboard." },
       { property: "og:title", content: "Sales Savvy — Premium E-Commerce" },
-      { property: "og:description", content: "Curated products, seamless checkout, and exceptional service." },
+      { property: "og:description", content: "Sales Savvy is a premium e-commerce platform offering curated products with seamless checkout, reviews, and an admin dashboard." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@salesavvy" },
+      { name: "twitter:title", content: "Sales Savvy — Premium E-Commerce" },
+      { name: "twitter:description", content: "Sales Savvy is a premium e-commerce platform offering curated products with seamless checkout, reviews, and an admin dashboard." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/95d33fa2-b378-41a9-929a-53e944163b37/id-preview-4cdd53d2--4654baaa-e90b-4cb0-817b-cc97fe66989c.lovable.app-1781587725681.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/95d33fa2-b378-41a9-929a-53e944163b37/id-preview-4cdd53d2--4654baaa-e90b-4cb0-817b-cc97fe66989c.lovable.app-1781587725681.png" },
     ],
     links: [
       {
