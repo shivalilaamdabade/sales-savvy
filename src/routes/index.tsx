@@ -46,7 +46,7 @@ function HomePage() {
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
           <div className="animate-fade-up">
             <span className="text-xs font-semibold tracking-widest text-primary uppercase">
-              New Collection 2024
+              New Collection
             </span>
             <h1 className="mt-4 text-balance text-5xl font-extrabold leading-[1.1] tracking-tight lg:text-6xl">
               Precision in <br />Every Detail.
